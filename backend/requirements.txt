@@ -1,0 +1,29 @@
+# Install PyTorch with CUDA FIRST (NVIDIA GPU), from the PyTorch index:
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu130
+# (driver older than CUDA 13? use .../whl/cu128 instead)
+# Then: pip install -r requirements.txt
+
+# Web server + streaming
+fastapi>=0.115
+uvicorn[standard]>=0.32
+python-multipart>=0.0.12
+
+# Audio I/O + DSP
+numpy>=1.26
+scipy>=1.13
+sounddevice>=0.5.0
+soundfile>=0.12.1
+
+# Download + separation
+yt-dlp[default]>=2025.11.12
+demucs>=4.0.1
+imageio-ffmpeg>=0.5.1
+
+# Real-time vocal effects (Vocal FX panel)
+pedalboard>=0.9.26
+
+# Optional RNNoise stage (ships the native rnnoise library)
+pyrnnoise>=0.4.0
+
+# Tests
+pytest>=8.0

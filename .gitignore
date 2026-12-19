@@ -1,0 +1,14 @@
+# Personal and generated data: recordings, song library (large WAVs), settings, logs
+/data/
+
+# Installed packages (reinstall: README → Setup)
+backend/.venv/
+frontend/node_modules/
+
+# Built UI (npm run build)
+frontend/dist/
+
+# Python and test caches
+__pycache__/
+*.pyc
+.pytest_cache/
